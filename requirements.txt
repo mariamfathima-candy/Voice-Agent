@@ -1,0 +1,15 @@
+
+livekit-plugins-openai
+livekit-agents
+livekit-plugins-noise-cancellation
+mem0ai
+duckduckgo-search
+langchain_community
+requests
+python-dotenv
+langchain
+langgraph
+numpy
+prometheus_client
+faiss-cpu
+sentence-transformers
