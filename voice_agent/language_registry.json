@@ -1,0 +1,17 @@
+{
+  "ta": {
+    "name": "Tamil",
+    "script": "Tamil",
+    "family": "Dravidian"
+  },
+  "ml": {
+    "name": "Malayalam",
+    "script": "Malayalam",
+    "family": "Dravidian"
+  },
+  "hi": {
+    "name": "Hindi",
+    "script": "Devanagari",
+    "family": "Indo-Aryan"
+  }
+}
